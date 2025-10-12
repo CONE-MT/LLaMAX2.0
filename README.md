@@ -27,20 +27,20 @@ The Qwen3-XPlus models show steady improvement in average spBLEU scores compared
 Meanwhile, the general reasoning abilities of Qwen3-XPlus on challenging math and code tasks and multilingual NLP tasks, though untrained in our process, are kept close or even improved compared with Qwen-3. 
 For a detailed analysis, please refer to Table 1,2 and Figure 7 in [our paper](http://arxiv.org).
 
-![general flores results](./images/introduction.pdf "general flores results")
+![general flores results](./images/introduction.jpg "general flores results")
 
-![general reasoning results](./images/complex_problem.pdf "general flores results")
+![general reasoning results](./images/complex_problem.jpg "general flores results")
 
 ![multilingual NLP results](./images/multilingual_nlp.png "multilingual NLP results")
 
 We also evaluate 11 representative languages from Flores-200 that are not covered in our training data, where our model still shows significant improvements.
 
-![unseen languages results](./images/figure_unseen_languages.pdf "unseen language results")
+![unseen languages results](./images/figure_unseen_languages.jpg "unseen language results")
 
 Experiments on another backbone (LLaMA-3.1-Instruct) and another task (code generation) also witness the effectiveness of our training pipeline.
 
 <p float="left">
-  <img src="./images/llama3.1_next.pdf" alt="llama results" width="45%" />
+  <img src="./images/llama3.1_next.jpg" alt="llama results" width="45%" />
   <img src="./images/code_generation.png" alt="code generation results" width="45.5%" />
 </p>
 

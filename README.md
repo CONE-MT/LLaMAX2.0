@@ -1,0 +1,55 @@
+# LLaMAX2.0: Your Translation-Enhanced Model also Performs Well in Reasoning
+
+[**HuggingFace**](https://huggingface.co/collections/LLaMAX/llamax20-68ad1c154fcf2623b75a068c) | [**Arxiv**](http://arxiv.org) | [**Citation**](#citation)
+
+LLaMAX2.0 proposes a simple but effective multilingual training pipeline, Layer-Selective Tuning, and a model family Qwen3-XPlus that excels both in massive multilingual translation and general reasoning tasks.
+The models are based on the Qwen3 series and are finetuned with parallel data in 17 languages.
+With Layer-Selective Tuning on around 0.8B token parallel data, Qwen3-XPlus reveals state-of-the-art translation performance on both trained and some untrained data, 
+while keeping the general reasoning ability close to or even better than the starting model Qwen3.
+Our results also show that the training pipeline can be applied to a broader range of languages, backbones and tasks.
+
+## News
+**📢[Oct 9, 2025] The 17-language versions of Qwen3-XPlus-8B and Qwen3-XPlus-14B are launched!**
+
+**🔥[Oct 9, 2025] Released the multilingual translation and reasoning models [Qwen3-XPlus-17langs-8B](https://huggingface.co/LLaMAX/Qwen3-XPlus-17langs-8B), [Qwen3-XPlus-17langs-14B](https://huggingface.co/LLaMAX/Qwen3-XPlus-17langs-14B)**
+
+## Model Download
+We implement multiple versions of the LLaMAX model, the model links are as follows:
+
+| Model                      | Description                            | HuggingFace Model Path                                                               |
+|:--------------------------:|:--------------------------------------:|:------------------------------------------------------------------------------------:|
+| Qwen3-XPlus-17langs-8B     | translation & instruction model        | [Qwen3-XPlus-17langs-8B](https://huggingface.co/LLaMAX/Qwen3-XPlus-17langs-8B)       |
+| Qwen3-XPlus-17langs-14B    | translation & instruction model        | [Qwen3-XPlus-17langs-14B](https://huggingface.co/LLaMAX/Qwen3-XPlus-17langs-14B)     |
+
+## Results
+
+The Qwen3-XPlus models show steady improvement in average spBLEU scores compared to the already strong Qwen3 models on the Flores-101 dataset.
+Meanwhile, the general reasoning abilities of Qwen3-XPlus on challenging math and code tasks and multilingual NLP tasks, though untrained in our process, are kept close or even improved compared with Qwen-3. 
+For a detailed analysis, please refer to Table 1,2 and Figure 7 in [our paper](http://arxiv.org).
+
+![general flores results](./images/PDFs/introduction.pdf "general flores results")
+
+![general reasoning results](./images/PDFs/complex_problem.pdf "general flores results")
+
+![multilingual NLP results](./images/PNGs/multilingual_nlp.png "multilingual NLP results")
+
+We also evaluate 11 representative languages from Flores-200 that are not covered in our training data, where our model still shows significant improvements.
+
+![unseen languages results](./images/PDFs/figure_unseen_languages.pdf")
+
+Experiments on another backbone (LLaMA-3.1-Instruct) and another task (code generation) also witness the effectiveness of our training pipeline.
+
+<p float="left">
+  <img src="./images/PDFs/llama3.1_next.pdf" alt="llama results" width="45%" />
+  <img src="./images/PNGs/code_generation.png" alt="other tasks results" width="45.5%" />
+</p>
+
+## Supported Languages
+[language list](./supported_languages.csv)
+
+<a name="citation"></a>
+## Citation
+If our model helps your work, please cite this paper:
+```
+
+```

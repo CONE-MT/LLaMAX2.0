@@ -1,6 +1,6 @@
 # LLaMAX2.0: Your Translation-Enhanced Model also Performs Well in Reasoning
 
-[**HuggingFace**](https://huggingface.co/collections/LLaMAX/llamax20-68ad1c154fcf2623b75a068c) | [**Arxiv**](http://arxiv.org) | [**Citation**](#citation)
+[**HuggingFace**](https://huggingface.co/collections/LLaMAX/llamax20-68ad1c154fcf2623b75a068c) | [**Arxiv**](https://arxiv.org/pdf/2510.09189) | [**Citation**](#citation)
 
 LLaMAX2.0 proposes a simple but effective multilingual training pipeline, Layer-Selective Tuning, and a model family Qwen3-XPlus that excels both in massive multilingual translation and general reasoning tasks.
 The models are based on the Qwen3 series and are finetuned with parallel data in 17 languages.
@@ -25,7 +25,7 @@ We implement multiple versions of the LLaMAX model, the model links are as follo
 
 The Qwen3-XPlus models show steady improvement in average spBLEU scores compared to the already strong Qwen3 models on the Flores-101 dataset.
 Meanwhile, the general reasoning abilities of Qwen3-XPlus on challenging math and code tasks and multilingual NLP tasks, though untrained in our process, are kept close or even improved compared with Qwen-3. 
-For a detailed analysis, please refer to Table 1,2 and Figure 7 in [our paper](http://arxiv.org).
+For a detailed analysis, please refer to Table 1,2 and Figure 7 in [our paper](https://arxiv.org/pdf/2510.09189).
 
 ![general flores results](./images/introduction.jpg "general flores results")
 
@@ -53,5 +53,17 @@ Experiments on another backbone (LLaMA-3.1-Instruct) and another task (code gene
 
 If our model helps your work, please cite this paper:
 ```
-
+@misc{gaoLLaMAX2YourTranslationEnhanced2025,
+  title = {{{LLaMAX2}}: {{Your Translation-Enhanced Model}} Also {{Performs Well}} in {{Reasoning}}},
+  shorttitle = {{{LLaMAX2}}},
+  author = {Gao, Changjiang and Huang, Zixian and Gong, Jingyang and Huang, Shujian and Li, Lei and Yuan, Fei},
+  year = {2025},
+  month = oct,
+  number = {arXiv:2510.09189},
+  eprint = {2510.09189},
+  primaryclass = {cs},
+  publisher = {arXiv},
+  doi = {10.48550/arXiv.2510.09189},
+  archiveprefix = {arXiv}
+}
 ```
